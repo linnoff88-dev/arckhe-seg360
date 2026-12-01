@@ -11,7 +11,7 @@ const config: Config = {
   coverageDirectory: '../coverage',
   testEnvironment: 'node',
   moduleNameMapper: {
-    '^@seg360/shared$': '<rootDir>/../../packages/shared/src',
+    '^@arckhe-seg360/shared$': '<rootDir>/../../packages/shared/src',
   },
 };
 

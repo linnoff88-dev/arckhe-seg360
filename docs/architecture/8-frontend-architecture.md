@@ -86,7 +86,7 @@ apps/web/src/
 'use client';
 import { useAuth } from '@/hooks/use-auth';
 import { redirect } from 'next/navigation';
-import { UserRole } from '@seg360/shared';
+import { UserRole } from '@arckhe-seg360/shared';
 
 interface Props {
   children: React.ReactNode;
@@ -134,4 +134,4 @@ apiClient.interceptors.response.use(
 ```
 
 ---
-
+

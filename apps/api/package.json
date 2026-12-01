@@ -1,5 +1,5 @@
 {
-  "name": "@seg360/api",
+  "name": "@arckhe-seg360/api",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -27,7 +27,7 @@
     "@nestjs/swagger": "^7.3.0",
     "@nestjs/throttler": "^6.5.0",
     "@prisma/client": "^5.12.0",
-    "@seg360/shared": "*",
+    "@arckhe-seg360/shared": "*",
     "axios": "^1.13.5",
     "bcrypt": "^6.0.0",
     "class-transformer": "^0.5.1",

@@ -12,7 +12,7 @@ docker-compose >= 2.x
 ### Initial Setup
 
 ```bash
-git clone https://github.com/linnoff88-dev/seg360.git
+git clone https://github.com/linnoff88-dev/arckhe-seg360.git
 cd seg360
 npm install
 cp .env.example .env
@@ -76,4 +76,4 @@ VIACEP_BASE_URL=https://viacep.com.br/ws
 ```
 
 ---
-
+

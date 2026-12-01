@@ -82,7 +82,7 @@ O projeto Seg360 — Marketplace de Seguros contra Calamidades — teve todas as
 | Backend | NestJS 10, Passport JWT, bcrypt, @nestjs/throttler |
 | Database | PostgreSQL 16 (Prisma ORM 5), Redis 7 |
 | Infra | Docker Compose, GitHub Actions CI |
-| Shared | @seg360/shared (types, constants, validations) |
+| Shared | @arckhe-seg360/shared (types, constants, validations) |
 
 ### Modulos Backend (NestJS)
 

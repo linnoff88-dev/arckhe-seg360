@@ -1,7 +1,7 @@
 import { Injectable, Logger } from '@nestjs/common';
 import { Prisma } from '@prisma/client';
 import { PrismaService } from '../../prisma/prisma.service';
-import { InsurtechProvider, QuoteRequest, QuoteResponse } from '@seg360/shared';
+import { InsurtechProvider, QuoteRequest, QuoteResponse } from '@arckhe-seg360/shared';
 import { MockInsurtechAdapter } from './providers/mock.adapter';
 
 @Injectable()

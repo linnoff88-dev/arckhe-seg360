@@ -1,5 +1,5 @@
 {
-  "name": "@seg360/web",
+  "name": "@arckhe-seg360/web",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
-    "@seg360/shared": "*",
+    "@arckhe-seg360/shared": "*",
     "axios": "^1.13.5",
     "next": "^14.2.0",
     "react": "^18.3.0",

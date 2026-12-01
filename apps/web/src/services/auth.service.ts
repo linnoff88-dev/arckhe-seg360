@@ -1,5 +1,5 @@
 import api from './api';
-import { RegisterInput, LoginInput } from '@seg360/shared';
+import { RegisterInput, LoginInput } from '@arckhe-seg360/shared';
 
 export interface AuthResponse {
   user: { id: string; email: string; name: string; role: string };

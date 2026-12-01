@@ -7,7 +7,7 @@ import { JwtService } from '@nestjs/jwt';
 import { ConfigService } from '@nestjs/config';
 import * as bcrypt from 'bcrypt';
 import { PrismaService } from '../../prisma/prisma.service';
-import { RegisterInput, LoginInput } from '@seg360/shared';
+import { RegisterInput, LoginInput } from '@arckhe-seg360/shared';
 
 const BCRYPT_SALT_ROUNDS = 10;
 

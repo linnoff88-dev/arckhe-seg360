@@ -2,7 +2,7 @@ import {
   InsurtechProvider,
   QuoteRequest,
   QuoteResponse,
-} from '@seg360/shared';
+} from '@arckhe-seg360/shared';
 
 export class MockInsurtechAdapter implements InsurtechProvider {
   readonly name = 'SeguroFacil';

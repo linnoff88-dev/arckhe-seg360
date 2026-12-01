@@ -1,7 +1,7 @@
 # 11. Unified Project Structure
 
 ```
-seg360/
+arckhe-seg360/
 ├── .github/
 │   └── workflows/
 │       ├── ci.yml                # Lint → Test → Build
@@ -50,4 +50,4 @@ seg360/
 ```
 
 ---
-
+

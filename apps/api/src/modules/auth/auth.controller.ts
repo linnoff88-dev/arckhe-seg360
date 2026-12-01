@@ -11,7 +11,7 @@ import {
   RegisterInput,
   LoginInput,
   RefreshInput,
-} from '@seg360/shared';
+} from '@arckhe-seg360/shared';
 
 @ApiTags('auth')
 @Controller('auth')

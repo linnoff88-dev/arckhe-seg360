@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
 import { PrismaService } from '../../prisma/prisma.service';
-import { HealthCheckResponse } from '@seg360/shared';
+import { HealthCheckResponse } from '@arckhe-seg360/shared';
 
 @Injectable()
 export class HealthService {

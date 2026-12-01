@@ -883,7 +883,7 @@ apps/web/src/
 'use client';
 import { useAuth } from '@/hooks/use-auth';
 import { redirect } from 'next/navigation';
-import { UserRole } from '@seg360/shared';
+import { UserRole } from '@arckhe-seg360/shared';
 
 interface Props {
   children: React.ReactNode;
@@ -1029,7 +1029,7 @@ sequenceDiagram
 ## 11. Unified Project Structure
 
 ```
-seg360/
+arckhe-seg360/
 ├── .github/
 │   └── workflows/
 │       ├── ci.yml                # Lint → Test → Build
@@ -1093,7 +1093,7 @@ docker-compose >= 2.x
 ### Initial Setup
 
 ```bash
-git clone https://github.com/linnoff88-dev/seg360.git
+git clone https://github.com/linnoff88-dev/arckhe-seg360.git
 cd seg360
 npm install
 cp .env.example .env

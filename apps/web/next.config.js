@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  transpilePackages: ['@seg360/shared'],
+  transpilePackages: ['@arckhe-seg360/shared'],
 };
 
 module.exports = nextConfig;
