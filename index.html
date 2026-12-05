@@ -1,253 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>arckhe-seg360 — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-seg360/capa/favicon.ico" type="image/x-icon">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
-.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
-.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
-.nav a:hover{border-color:#6C67BD;color:#6C67BD}
-.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
-.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
-.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
-.wrap p{margin:.8rem 0}
-.wrap strong{color:#AA85B1}
-.wrap a{color:#697B93}
-.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
-.wrap li{margin:.4rem 0}
-pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
-code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
-th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
-td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
-img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
-.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
-.rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>arckhe-seg360</h1><p>- [Sobre o Projeto](#sobre-o-projeto)</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-seg360/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-seg360/guia/">Guia</a></div>
-<div class="wrap">
-<p><a href="capa/capa.png">![arckhe-seg360 — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-seg360/)</p>
-<p></p></p>
-<p><strong>Protecao acessivel contra enchentes, deslizamentos, vendavais e granizo para o Brasil.</strong></p>
-<p></p></p>
-<p></p></p>
-<p>---</p>
-<h2>Indice</h2>
-<ul>
-<li><a href="#sobre-o-projeto">Sobre o Projeto</a></li>
-</ul>
-<ul>
-<li><a href="#o-problema">O Problema</a></li>
-</ul>
-<ul>
-<li><a href="#a-solucao">A Solucao</a></li>
-</ul>
-<ul>
-<li><a href="#funcionalidades">Funcionalidades</a></li>
-</ul>
-<ul>
-<li><a href="#publico-alvo">Publico-Alvo</a></li>
-</ul>
-<ul>
-<li><a href="#modelo-de-negocio">Modelo de Negocio</a></li>
-</ul>
-<ul>
-<li><a href="#metricas-de-sucesso">Metricas de Sucesso</a></li>
-</ul>
-<ul>
-<li><a href="#arquitetura-tecnica">Arquitetura Tecnica</a></li>
-</ul>
-<ul>
-<li><a href="#tech-stack">Tech Stack</a></li>
-</ul>
-<ul>
-<li><a href="#estrutura-do-projeto">Estrutura do Projeto</a></li>
-</ul>
-<ul>
-<li><a href="#modelos-de-dados">Modelos de Dados</a></li>
-</ul>
-<ul>
-<li><a href="#api--endpoints">API — Endpoints</a></li>
-</ul>
-<ul>
-<li><a href="#setup-local">Setup Local</a></li>
-</ul>
-<ul>
-<li><a href="#scripts-disponiveis">Scripts Disponiveis</a></li>
-</ul>
-<ul>
-<li><a href="#testes">Testes</a></li>
-</ul>
-<ul>
-<li><a href="#deploy">Deploy</a></li>
-</ul>
-<ul>
-<li><a href="#variaveis-de-ambiente">Variaveis de Ambiente</a></li>
-</ul>
-<ul>
-<li><a href="#roadmap">Roadmap</a></li>
-</ul>
-<ul>
-<li><a href="#contribuicao">Contribuicao</a></li>
-</ul>
-<p>---</p>
-<h2>Sobre o Projeto</h2>
-<p><strong>Seg360</strong> e o primeiro marketplace brasileiro especializado em seguros contra calamidades naturais. A plataforma conecta consumidores, corretores de seguros e seguradoras/insurtechs em um ecossistema digital focado em educacao sobre risco, cotacao instantanea e contratacao 100% online.</p>
-<p>O nome "Seg360" representa a visao de <strong>protecao 360 graus</strong> contra desastres naturais — cobrindo todos os tipos de risco (enchente, deslizamento, vendaval, granizo) em todas as regioes do Brasil.</p>
-<p>---</p>
-<h2>O Problema</h2>
-<p>O Brasil enfrenta uma crise crescente de desastres naturais com protecao de seguro quase inexistente:</p>
-<table>
-<tr><th>Indicador</th><th>Valor</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>Prejuizos por desastres (2013-2024)</th><th>**R$ 732 bilhoes**</th></tr>
-</table>
-<table>
-<tr><th>Prejuizos so em 2025 (ate abril)</th><th>**R$ 28,5 bilhoes**</th></tr>
-</table>
-<table>
-<tr><th>Alertas do Cemaden em 2024</th><th>**3.620** (recorde historico)</th></tr>
-</table>
-<table>
-<tr><th>Lares com seguro contra enchente</th><th>**&lt; 0,14%** (~126 mil de ~90 milhoes)</th></tr>
-</table>
-<table>
-<tr><th>Residencias com seguro residencial</th><th>~20%, mas &lt; 1% cobre enchente</th></tr>
-</table>
-<h3>Por que as solucoes atuais falham</h3>
-<p>1. <strong>Cobertura de enchente nao vem no plano basico</strong> — precisa ser contratada a parte e a maioria desconhece</p>
-<p>2. <strong>Vieses cognitivos</strong> impedem a compra: otimismo ("nao vai acontecer comigo"), aversao a perda, inercia</p>
-<p>3. <strong>Processo burocratico</strong>: contratacao complexa, linguagem tecnica, dependencia de corretor presencial</p>
-<p>4. <strong>Percepcao errada de preco</strong>: consumidores acham que custa como seguro de carro, quando custa R$15-50/mes</p>
-<p>5. <strong>Nenhum player focado</strong> especificamente em seguros contra calamidades/desastres naturais</p>
-<p>---</p>
-<h2>A Solucao</h2>
-<p>Seg360 se diferencia por:</p>
-<ul>
-<li><strong>Simulador de Risco por CEP</strong>: Ferramenta viral que mostra o risco real de desastre na regiao do usuario usando dados publicos (Cemaden, IBGE, Defesa Civil)</li>
-</ul>
-<ul>
-<li><strong>Comparador de Coberturas</strong>: Mostra claramente o que cada apolice cobre e o que NAO cobre, com linguagem simples</li>
-</ul>
-<ul>
-<li><strong>Cotacao em 60 segundos</strong>: Processo 100% digital, wizard de 3 passos, sem burocracia</li>
-</ul>
-<ul>
-<li><strong>Micro-seguros acessiveis</strong>: Planos a partir de R$9,90/mes via Pix, modelo assinatura sem fidelidade</li>
-</ul>
-<ul>
-<li><strong>Plataforma de Corretores</strong>: Leads quentes, links de referencia, comissoes de 30-40% — um nicho lucrativo para corretores diversificarem carteira</li>
-</ul>
-<p>---</p>
-<h2>Funcionalidades</h2>
-<h3>Para Consumidores</h3>
-<table>
-<tr><th>Funcionalidade</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>Simulador de Risco</th><th>Digite seu CEP e veja o nivel de risco, historico de desastres e prejuizo medio na sua regiao</th></tr>
-</table>
-<table>
-<tr><th>Cotacao Instantanea</th><th>Wizard de 3 passos: dados do imovel, dados pessoais, resultado com planos comparados</th></tr>
-</table>
-<table>
-<tr><th>Comparador de Coberturas</th><th>Cards lado a lado com checkmarks (cobre) e X (nao cobre) para cada cobertura</th></tr>
-</table>
-<table>
-<tr><th>Contratacao Digital</th><th>Pagamento via Pix (QR Code) ou cartao de credito, emissao imediata de apolice</th></tr>
-</table>
-<table>
-<tr><th>Painel do Consumidor</th><th>Apolices ativas, indicador de protecao, historico de simulacoes</th></tr>
-</table>
-<table>
-<tr><th>Gestao de Assinatura</th><th>Cancelamento, historico de pagamentos, troca de metodo de pagamento</th></tr>
-</table>
-<h3>Para Corretores</h3>
-<table>
-<tr><th>Funcionalidade</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>Onboarding com SUSEP</th><th>Cadastro com validacao de registro SUSEP (15 digitos), status verificado por admin</th></tr>
-</table>
-<table>
-<tr><th>Dashboard de Metricas</th><th>Leads recebidos, cotacoes geradas, vendas concluidas, comissao total do mes</th></tr>
-</table>
-<table>
-<tr><th>Gestao de Leads</th><th>Lista com status (Novo/Contatado/Convertido/Perdido), filtros, notas</th></tr>
-</table>
-<table>
-<tr><th>Links de Referencia</th><th>Link personalizado do simulador (`/simulador?ref=CODIGO`) com rastreamento de cliques, cotacoes e vendas</th></tr>
-</table>
-<table>
-<tr><th>Comissoes</th><th>Historico, valor pendente e pago, calculado automaticamente na venda</th></tr>
-</table>
-<h3>Para Administradores</h3>
-<table>
-<tr><th>Funcionalidade</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>Metricas da Plataforma</th><th>Apolices ativas, GMV mensal, corretores ativos, taxa de conversao</th></tr>
-</table>
-<table>
-<tr><th>Gestao de Corretores</th><th>Lista com status, acao de verificar/aprovar</th></tr>
-</table>
-<table>
-<tr><th>Verificacao de Corretores</th><th>Workflow PENDING -&gt; ACTIVE via painel admin</th></tr>
-</table>
-<h3>Funcionalidades Transversais</h3>
-<table>
-<tr><th>Funcionalidade</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>Autenticacao JWT</th><th>Access token (15min) + refresh token (7d), bcrypt, rate limiting</th></tr>
-</table>
-<table>
-<tr><th>Perfis (RBAC)</th><th>Consumidor, Corretor, Admin — com guards e navegacao condicional</th></tr>
-</table>
-<table>
-<tr><th>Email Notifications</th><th>6 templates HTML responsivos: registro, boas-vindas corretor, confirmacao apolice, renovacao, cancelamento, novo lead</th></tr>
-</table>
-<table>
-<tr><th>Landing Page SEO</th><th>Hero, stats, &quot;Como Funciona&quot;, FAQ, footer, meta tags, Open Graph</th></tr>
-</table>
-<table>
-<tr><th>Paginas SEO Regionais</th><th>10 paginas SSG por estado/cidade com JSON-LD e breadcrumbs</th></tr>
-</table>
-<table>
-<tr><th>Sitemap XML</th><th>Gerado automaticamente incluindo paginas regionais</th></tr>
-</table>
-<p>---</p>
-<h2>Publico-Alvo</h2>
-<h3>Consumidores (B2C)</h3>
-<p>Proprietarios ou inquilinos de imoveis em regioes com historico de enchente, deslizamento ou vendaval — especialmente RS, litoral SP/RJ, BA, MG, SC. Pessoas que nao sabem que a cobertura de enchente e separada do seguro residencial e que desconhecem opcoes acessiveis.</p>
-<h3>Corretores de Seguros (B2B)</h3>
-<p>Corretores registrados na SUSEP, especialmente independentes que buscam diversificar carteira. Hoje 70% da receita vem de auto (comissao 10-25%). No Seg360, acessam nicho lucrativo (comissao 30-40%) com leads quentes e ferramentas digitais.</p>
-<h3>Seguradoras e Insurtechs (B2B)</h3>
-<p>Seguradoras que oferecem produtos de seguro residencial/calamidade (Simple2u, 88i), buscando novos canais de distribuicao digital.</p>
-<p>---</p>
-<h2>Modelo de Negocio</h2>
-<pre>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>arckhe-seg360 — ARCKHÉ AI</title> <link rel="icon" href="https://linnoff88-dev.github.io/arckhe-seg360/capa/favicon.ico" type="image/x-icon"> <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6c67bd,#697b93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#aa85b1;margin:1rem auto;max-width:700px}.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697b93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}.nav a:hover{border-color:#6c67bd;color:#6c67bd}.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}.wrap h2{color:#6c67bd;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}.wrap h3{color:#aa85b1;font-size:1.05rem;margin:1rem 0 .5rem}.wrap p{margin:.8rem 0}.wrap strong{color:#aa85b1}.wrap a{color:#697b93}.wrap ol,.wrap ul{margin:.8rem 0 .8rem 1.3rem}.wrap li{margin:.4rem 0}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#aa85b1;font-size:.9em}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}th{background:#14141f;color:#6c67bd;text-align:left;padding:.6rem;border:1px solid #26263a}td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697b93}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="hero"><h1>arckhe-seg360</h1><p>- [Sobre o Projeto](#sobre-o-projeto)</p></div> <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-seg360/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-seg360/guia/">Guia</a></div> <div class="wrap"> <p><a href="capa/capa.png">![arckhe-seg360 — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-seg360/)</p> <p></p><p></p> <p><strong>Protecao acessivel contra enchentes, deslizamentos, vendavais e granizo para o Brasil.</strong></p> <p></p><p></p> <p></p><p></p> <p>---</p> <h2>Indice</h2> <ul> <li><a href="#sobre-o-projeto">Sobre o Projeto</a></li> </ul> <ul> <li><a href="#o-problema">O Problema</a></li> </ul> <ul> <li><a href="#a-solucao">A Solucao</a></li> </ul> <ul> <li><a href="#funcionalidades">Funcionalidades</a></li> </ul> <ul> <li><a href="#publico-alvo">Publico-Alvo</a></li> </ul> <ul> <li><a href="#modelo-de-negocio">Modelo de Negocio</a></li> </ul> <ul> <li><a href="#metricas-de-sucesso">Metricas de Sucesso</a></li> </ul> <ul> <li><a href="#arquitetura-tecnica">Arquitetura Tecnica</a></li> </ul> <ul> <li><a href="#tech-stack">Tech Stack</a></li> </ul> <ul> <li><a href="#estrutura-do-projeto">Estrutura do Projeto</a></li> </ul> <ul> <li><a href="#modelos-de-dados">Modelos de Dados</a></li> </ul> <ul> <li><a href="#api--endpoints">API — Endpoints</a></li> </ul> <ul> <li><a href="#setup-local">Setup Local</a></li> </ul> <ul> <li><a href="#scripts-disponiveis">Scripts Disponiveis</a></li> </ul> <ul> <li><a href="#testes">Testes</a></li> </ul> <ul> <li><a href="#deploy">Deploy</a></li> </ul> <ul> <li><a href="#variaveis-de-ambiente">Variaveis de Ambiente</a></li> </ul> <ul> <li><a href="#roadmap">Roadmap</a></li> </ul> <ul> <li><a href="#contribuicao">Contribuicao</a></li> </ul> <p>---</p> <h2>Sobre o Projeto</h2> <p><strong>Seg360</strong> e o primeiro marketplace brasileiro especializado em seguros contra calamidades naturais. A plataforma conecta consumidores, corretores de seguros e seguradoras/insurtechs em um ecossistema digital focado em educacao sobre risco, cotacao instantanea e contratacao 100% online.</p> <p>O nome "Seg360" representa a visao de <strong>protecao 360 graus</strong> contra desastres naturais — cobrindo todos os tipos de risco (enchente, deslizamento, vendaval, granizo) em todas as regioes do Brasil.</p> <p>---</p> <h2>O Problema</h2> <p>O Brasil enfrenta uma crise crescente de desastres naturais com protecao de seguro quase inexistente:</p> <table> <tr><th>Indicador</th><th>Valor</th></tr> </table> <table> </table> <table> <tr><th>Prejuizos por desastres (2013-2024)</th><th>**R$ 732 bilhoes**</th></tr> </table> <table> <tr><th>Prejuizos so em 2025 (ate abril)</th><th>**R$ 28,5 bilhoes**</th></tr> </table> <table> <tr><th>Alertas do Cemaden em 2024</th><th>**3.620** (recorde historico)</th></tr> </table> <table> <tr><th>Lares com seguro contra enchente</th><th>**&lt; 0,14%** (~126 mil de ~90 milhoes)</th></tr> </table> <table> <tr><th>Residencias com seguro residencial</th><th>~20%, mas &lt; 1% cobre enchente</th></tr> </table> <h3>Por que as solucoes atuais falham</h3> <p>1. <strong>Cobertura de enchente nao vem no plano basico</strong> — precisa ser contratada a parte e a maioria desconhece</p> <p>2. <strong>Vieses cognitivos</strong> impedem a compra: otimismo ("nao vai acontecer comigo"), aversao a perda, inercia</p> <p>3. <strong>Processo burocratico</strong>: contratacao complexa, linguagem tecnica, dependencia de corretor presencial</p> <p>4. <strong>Percepcao errada de preco</strong>: consumidores acham que custa como seguro de carro, quando custa R$15-50/mes</p> <p>5. <strong>Nenhum player focado</strong> especificamente em seguros contra calamidades/desastres naturais</p> <p>---</p> <h2>A Solucao</h2> <p>Seg360 se diferencia por:</p> <ul> <li><strong>Simulador de Risco por CEP</strong>: Ferramenta viral que mostra o risco real de desastre na regiao do usuario usando dados publicos (Cemaden, IBGE, Defesa Civil)</li> </ul> <ul> <li><strong>Comparador de Coberturas</strong>: Mostra claramente o que cada apolice cobre e o que NAO cobre, com linguagem simples</li> </ul> <ul> <li><strong>Cotacao em 60 segundos</strong>: Processo 100% digital, wizard de 3 passos, sem burocracia</li> </ul> <ul> <li><strong>Micro-seguros acessiveis</strong>: Planos a partir de R$9,90/mes via Pix, modelo assinatura sem fidelidade</li> </ul> <ul> <li><strong>Plataforma de Corretores</strong>: Leads quentes, links de referencia, comissoes de 30-40% — um nicho lucrativo para corretores diversificarem carteira</li> </ul> <p>---</p> <h2>Funcionalidades</h2> <h3>Para Consumidores</h3> <table> <tr><th>Funcionalidade</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>Simulador de Risco</th><th>Digite seu CEP e veja o nivel de risco, historico de desastres e prejuizo medio na sua regiao</th></tr> </table> <table> <tr><th>Cotacao Instantanea</th><th>Wizard de 3 passos: dados do imovel, dados pessoais, resultado com planos comparados</th></tr> </table> <table> <tr><th>Comparador de Coberturas</th><th>Cards lado a lado com checkmarks (cobre) e X (nao cobre) para cada cobertura</th></tr> </table> <table> <tr><th>Contratacao Digital</th><th>Pagamento via Pix (QR Code) ou cartao de credito, emissao imediata de apolice</th></tr> </table> <table> <tr><th>Painel do Consumidor</th><th>Apolices ativas, indicador de protecao, historico de simulacoes</th></tr> </table> <table> <tr><th>Gestao de Assinatura</th><th>Cancelamento, historico de pagamentos, troca de metodo de pagamento</th></tr> </table> <h3>Para Corretores</h3> <table> <tr><th>Funcionalidade</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>Onboarding com SUSEP</th><th>Cadastro com validacao de registro SUSEP (15 digitos), status verificado por admin</th></tr> </table> <table> <tr><th>Dashboard de Metricas</th><th>Leads recebidos, cotacoes geradas, vendas concluidas, comissao total do mes</th></tr> </table> <table> <tr><th>Gestao de Leads</th><th>Lista com status (Novo/Contatado/Convertido/Perdido), filtros, notas</th></tr> </table> <table> <tr><th>Links de Referencia</th><th>Link personalizado do simulador (`/simulador?ref=CODIGO`) com rastreamento de cliques, cotacoes e vendas</th></tr> </table> <table> <tr><th>Comissoes</th><th>Historico, valor pendente e pago, calculado automaticamente na venda</th></tr> </table> <h3>Para Administradores</h3> <table> <tr><th>Funcionalidade</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>Metricas da Plataforma</th><th>Apolices ativas, GMV mensal, corretores ativos, taxa de conversao</th></tr> </table> <table> <tr><th>Gestao de Corretores</th><th>Lista com status, acao de verificar/aprovar</th></tr> </table> <table> <tr><th>Verificacao de Corretores</th><th>Workflow PENDING -&gt; ACTIVE via painel admin</th></tr> </table> <h3>Funcionalidades Transversais</h3> <table> <tr><th>Funcionalidade</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>Autenticacao JWT</th><th>Access token (15min) + refresh token (7d), bcrypt, rate limiting</th></tr> </table> <table> <tr><th>Perfis (RBAC)</th><th>Consumidor, Corretor, Admin — com guards e navegacao condicional</th></tr> </table> <table> <tr><th>Email Notifications</th><th>6 templates HTML responsivos: registro, boas-vindas corretor, confirmacao apolice, renovacao, cancelamento, novo lead</th></tr> </table> <table> <tr><th>Landing Page SEO</th><th>Hero, stats, &quot;Como Funciona&quot;, FAQ, footer, meta tags, Open Graph</th></tr> </table> <table> <tr><th>Paginas SEO Regionais</th><th>10 paginas SSG por estado/cidade com JSON-LD e breadcrumbs</th></tr> </table> <table> <tr><th>Sitemap XML</th><th>Gerado automaticamente incluindo paginas regionais</th></tr> </table> <p>---</p> <h2>Publico-Alvo</h2> <h3>Consumidores (B2C)</h3> <p>Proprietarios ou inquilinos de imoveis em regioes com historico de enchente, deslizamento ou vendaval — especialmente RS, litoral SP/RJ, BA, MG, SC. Pessoas que nao sabem que a cobertura de enchente e separada do seguro residencial e que desconhecem opcoes acessiveis.</p> <h3>Corretores de Seguros (B2B)</h3> <p>Corretores registrados na SUSEP, especialmente independentes que buscam diversificar carteira. Hoje 70% da receita vem de auto (comissao 10-25%). No Seg360, acessam nicho lucrativo (comissao 30-40%) com leads quentes e ferramentas digitais.</p> <h3>Seguradoras e Insurtechs (B2B)</h3> <p>Seguradoras que oferecem produtos de seguro residencial/calamidade (Simple2u, 88i), buscando novos canais de distribuicao digital.</p> <p>---</p> <h2>Modelo de Negocio</h2> <pre>
 
 Consumidor ──compra──&gt; Seg360 ──distribui──&gt; Insurtech/Seguradora
 
@@ -259,74 +41,7 @@ Consumidor ──compra──&gt; Seg360 ──distribui──&gt; Insurtech/Seg
 
               Corretor ←──comissao (30-40%)
 
-</pre>
-<ul>
-<li><strong>Modelo</strong>: Embedded Insurance via API — Seg360 distribui produtos de seguradoras parceiras</li>
-</ul>
-<ul>
-<li><strong>Receita</strong>: Take rate sobre cada venda (porcentagem do premio mensal)</li>
-</ul>
-<ul>
-<li><strong>Pagamento</strong>: Assinatura mensal sem fidelidade, via Pix ou cartao</li>
-</ul>
-<ul>
-<li><strong>Split</strong>: Plataforma retém comissao, repassa parcela ao corretor (quando aplicavel)</li>
-</ul>
-<p>---</p>
-<h2>Metricas de Sucesso</h2>
-<h3>Metas para 6 meses pos-lancamento</h3>
-<table>
-<tr><th>Metrica</th><th>Meta</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>Apolices vendidas</th><th>1.000</th></tr>
-</table>
-<table>
-<tr><th>Corretores ativos</th><th>50</th></tr>
-</table>
-<table>
-<tr><th>Simulacoes de risco</th><th>50.000</th></tr>
-</table>
-<table>
-<tr><th>Tempo medio de cotacao</th><th>&lt; 60 segundos</th></tr>
-</table>
-<table>
-<tr><th>Conversao simulador -&gt; cotacao</th><th>&gt; 15%</th></tr>
-</table>
-<table>
-<tr><th>Conversao cotacao -&gt; contratacao</th><th>&gt; 8%</th></tr>
-</table>
-<table>
-<tr><th>NPS de corretores</th><th>&gt; 60</th></tr>
-</table>
-<table>
-<tr><th>Unit economics</th><th>LTV &gt; 3x CAC</th></tr>
-</table>
-<h3>KPIs Monitorados</h3>
-<ul>
-<li><strong>GMV</strong> (Gross Merchandise Value) — Volume total de premios vendidos</li>
-</ul>
-<ul>
-<li><strong>Take Rate</strong> — % retida pela plataforma</li>
-</ul>
-<ul>
-<li><strong>CAC</strong> — Custo de aquisicao por cliente</li>
-</ul>
-<ul>
-<li><strong>LTV</strong> — Valor do cliente ao longo do tempo</li>
-</ul>
-<ul>
-<li><strong>Churn Rate</strong> — Taxa de cancelamento mensal</li>
-</ul>
-<ul>
-<li><strong>Corretores Ativos</strong> — Com pelo menos 1 venda/mes</li>
-</ul>
-<p>---</p>
-<h2>Arquitetura Tecnica</h2>
-<h3>Visao Geral</h3>
-<pre>
+</pre> <ul> <li><strong>Modelo</strong>: Embedded Insurance via API — Seg360 distribui produtos de seguradoras parceiras</li> </ul> <ul> <li><strong>Receita</strong>: Take rate sobre cada venda (porcentagem do premio mensal)</li> </ul> <ul> <li><strong>Pagamento</strong>: Assinatura mensal sem fidelidade, via Pix ou cartao</li> </ul> <ul> <li><strong>Split</strong>: Plataforma retém comissao, repassa parcela ao corretor (quando aplicavel)</li> </ul> <p>---</p> <h2>Metricas de Sucesso</h2> <h3>Metas para 6 meses pos-lancamento</h3> <table> <tr><th>Metrica</th><th>Meta</th></tr> </table> <table> </table> <table> <tr><th>Apolices vendidas</th><th>1.000</th></tr> </table> <table> <tr><th>Corretores ativos</th><th>50</th></tr> </table> <table> <tr><th>Simulacoes de risco</th><th>50.000</th></tr> </table> <table> <tr><th>Tempo medio de cotacao</th><th>&lt; 60 segundos</th></tr> </table> <table> <tr><th>Conversao simulador -&gt; cotacao</th><th>&gt; 15%</th></tr> </table> <table> <tr><th>Conversao cotacao -&gt; contratacao</th><th>&gt; 8%</th></tr> </table> <table> <tr><th>NPS de corretores</th><th>&gt; 60</th></tr> </table> <table> <tr><th>Unit economics</th><th>LTV &gt; 3x CAC</th></tr> </table> <h3>KPIs Monitorados</h3> <ul> <li><strong>GMV</strong> (Gross Merchandise Value) — Volume total de premios vendidos</li> </ul> <ul> <li><strong>Take Rate</strong> — % retida pela plataforma</li> </ul> <ul> <li><strong>CAC</strong> — Custo de aquisicao por cliente</li> </ul> <ul> <li><strong>LTV</strong> — Valor do cliente ao longo do tempo</li> </ul> <ul> <li><strong>Churn Rate</strong> — Taxa de cancelamento mensal</li> </ul> <ul> <li><strong>Corretores Ativos</strong> — Com pelo menos 1 venda/mes</li> </ul> <p>---</p> <h2>Arquitetura Tecnica</h2> <h3>Visao Geral</h3> <pre>
 
                     ┌─────────────────┐
 
@@ -380,83 +95,7 @@ Consumidor ──compra──&gt; Seg360 ──distribui──&gt; Insurtech/Seg
 
                                     └─ Payment Gateway
 
-</pre>
-<h3>Padroes Arquiteturais</h3>
-<table>
-<tr><th>Padrao</th><th>Aplicacao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>**Monolito Modular**</th><th>Backend NestJS com 10 modulos por dominio</th></tr>
-</table>
-<table>
-<tr><th>**Adapter Pattern**</th><th>Interface `InsurtechProvider` com MockAdapter (swap para providers reais)</th></tr>
-</table>
-<table>
-<tr><th>**Guard-Based RBAC**</th><th>JwtAuthGuard + RolesGuard + ThrottlerGuard com @Public() bypass</th></tr>
-</table>
-<table>
-<tr><th>**API Client Layer**</th><th>Frontend acessa backend via camada de services (nunca fetch direto)</th></tr>
-</table>
-<table>
-<tr><th>**SSR/SSG + CSR**</th><th>Paginas publicas em SSG (SEO), dashboards em CSR (auth)</th></tr>
-</table>
-<table>
-<tr><th>**Global Module**</th><th>EmailModule disponivel em todos os modulos</th></tr>
-</table>
-<p>---</p>
-<h2>Tech Stack</h2>
-<table>
-<tr><th>Camada</th><th>Tecnologia</th><th>Versao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>**Frontend**</th><th>Next.js (App Router)</th><th>14+</th></tr>
-</table>
-<table>
-<tr><th>**Estilos**</th><th>Tailwind CSS</th><th>3.4+</th></tr>
-</table>
-<table>
-<tr><th>**Estado**</th><th>Zustand</th><th>5.x</th></tr>
-</table>
-<table>
-<tr><th>**Formularios**</th><th>react-hook-form + Zod</th><th>7.x / 3.x</th></tr>
-</table>
-<table>
-<tr><th>**Backend**</th><th>NestJS</th><th>10+</th></tr>
-</table>
-<table>
-<tr><th>**ORM**</th><th>Prisma</th><th>5+</th></tr>
-</table>
-<table>
-<tr><th>**Banco**</th><th>PostgreSQL</th><th>16</th></tr>
-</table>
-<table>
-<tr><th>**Cache**</th><th>Redis</th><th>7</th></tr>
-</table>
-<table>
-<tr><th>**Auth**</th><th>JWT (Passport) + bcrypt</th><th>-</th></tr>
-</table>
-<table>
-<tr><th>**HTTP Client**</th><th>Axios</th><th>1.x</th></tr>
-</table>
-<table>
-<tr><th>**Linguagem**</th><th>TypeScript</th><th>5.4+</th></tr>
-</table>
-<table>
-<tr><th>**Testes**</th><th>Jest + Supertest</th><th>29.x</th></tr>
-</table>
-<table>
-<tr><th>**Infra Dev**</th><th>Docker Compose</th><th>2.x</th></tr>
-</table>
-<table>
-<tr><th>**CI/CD**</th><th>GitHub Actions</th><th>-</th></tr>
-</table>
-<p>---</p>
-<h2>Estrutura do Projeto</h2>
-<pre>
+</pre> <h3>Padroes Arquiteturais</h3> <table> <tr><th>Padrao</th><th>Aplicacao</th></tr> </table> <table> </table> <table> <tr><th>**Monolito Modular**</th><th>Backend NestJS com 10 modulos por dominio</th></tr> </table> <table> <tr><th>**Adapter Pattern**</th><th>Interface `InsurtechProvider` com MockAdapter (swap para providers reais)</th></tr> </table> <table> <tr><th>**Guard-Based RBAC**</th><th>JwtAuthGuard + RolesGuard + ThrottlerGuard com @Public() bypass</th></tr> </table> <table> <tr><th>**API Client Layer**</th><th>Frontend acessa backend via camada de services (nunca fetch direto)</th></tr> </table> <table> <tr><th>**SSR/SSG + CSR**</th><th>Paginas publicas em SSG (SEO), dashboards em CSR (auth)</th></tr> </table> <table> <tr><th>**Global Module**</th><th>EmailModule disponivel em todos os modulos</th></tr> </table> <p>---</p> <h2>Tech Stack</h2> <table> <tr><th>Camada</th><th>Tecnologia</th><th>Versao</th></tr> </table> <table> </table> <table> <tr><th>**Frontend**</th><th>Next.js (App Router)</th><th>14+</th></tr> </table> <table> <tr><th>**Estilos**</th><th>Tailwind CSS</th><th>3.4+</th></tr> </table> <table> <tr><th>**Estado**</th><th>Zustand</th><th>5.x</th></tr> </table> <table> <tr><th>**Formularios**</th><th>react-hook-form + Zod</th><th>7.x / 3.x</th></tr> </table> <table> <tr><th>**Backend**</th><th>NestJS</th><th>10+</th></tr> </table> <table> <tr><th>**ORM**</th><th>Prisma</th><th>5+</th></tr> </table> <table> <tr><th>**Banco**</th><th>PostgreSQL</th><th>16</th></tr> </table> <table> <tr><th>**Cache**</th><th>Redis</th><th>7</th></tr> </table> <table> <tr><th>**Auth**</th><th>JWT (Passport) + bcrypt</th><th>-</th></tr> </table> <table> <tr><th>**HTTP Client**</th><th>Axios</th><th>1.x</th></tr> </table> <table> <tr><th>**Linguagem**</th><th>TypeScript</th><th>5.4+</th></tr> </table> <table> <tr><th>**Testes**</th><th>Jest + Supertest</th><th>29.x</th></tr> </table> <table> <tr><th>**Infra Dev**</th><th>Docker Compose</th><th>2.x</th></tr> </table> <table> <tr><th>**CI/CD**</th><th>GitHub Actions</th><th>-</th></tr> </table> <p>---</p> <h2>Estrutura do Projeto</h2> <pre>
 
 seg360/
 
@@ -588,11 +227,7 @@ seg360/
 
 └── todo.md                         # Progresso de execucao
 
-</pre>
-<p>---</p>
-<h2>Modelos de Dados</h2>
-<p>O banco PostgreSQL possui <strong>11 modelos</strong> gerenciados pelo Prisma ORM:</p>
-<pre>
+</pre> <p>---</p> <h2>Modelos de Dados</h2> <p>O banco PostgreSQL possui <strong>11 modelos</strong> gerenciados pelo Prisma ORM:</p> <pre>
 
 ┌──────────┐     ┌──────────────┐     ┌──────────┐
 
@@ -630,191 +265,7 @@ seg360/
 
 └──────────┘
 
-</pre>
-<table>
-<tr><th>Modelo</th><th>Descricao</th><th>Campos-chave</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>**User**</th><th>Usuario (consumidor/corretor/admin)</th><th>email, role, passwordHash</th></tr>
-</table>
-<table>
-<tr><th>**BrokerProfile**</th><th>Perfil profissional do corretor</th><th>susepRegistration, status (PENDING/ACTIVE)</th></tr>
-</table>
-<table>
-<tr><th>**RiskData**</th><th>Risco de calamidade por CEP</th><th>cep, riskLevel, riskTypes, avgDamage</th></tr>
-</table>
-<table>
-<tr><th>**Quote**</th><th>Cotacao de seguro</th><th>providerName, monthlyPremium, coverageDetails (JSON)</th></tr>
-</table>
-<table>
-<tr><th>**Payment**</th><th>Pagamento (unico ou recorrente)</th><th>method (PIX/CARD), status, gatewayId</th></tr>
-</table>
-<table>
-<tr><th>**Policy**</th><th>Apolice emitida</th><th>policyNumber (SEG360-YYYYMMDD-XXXXX), status</th></tr>
-</table>
-<table>
-<tr><th>**Lead**</th><th>Lead atribuido a corretor</th><th>consumerName, cep, status (NEW/CONTACTED/CONVERTED/LOST)</th></tr>
-</table>
-<table>
-<tr><th>**Referral**</th><th>Link de referencia do corretor</th><th>code, clicks, quotesGenerated, salesCompleted</th></tr>
-</table>
-<table>
-<tr><th>**Commission**</th><th>Comissao por venda</th><th>amount, percentage, status (PENDING/PAID)</th></tr>
-</table>
-<table>
-<tr><th>**EmailLog**</th><th>Auditoria de emails enviados</th><th>templateId, status (SENT/FAILED)</th></tr>
-</table>
-<table>
-<tr><th>**InsurancePartner**</th><th>Seguradora parceira (schema)</th><th>apiEndpoint, commissionRate</th></tr>
-</table>
-<p>---</p>
-<h2>API — Endpoints</h2>
-<p>Base URL: <code>http://localhost:3001/api</code></p>
-<h3>Autenticacao</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>POST</th><th>`/auth/register`</th><th>Publico</th><th>Registro (email, password, name, role)</th></tr>
-</table>
-<table>
-<tr><th>POST</th><th>`/auth/login`</th><th>Publico</th><th>Login — retorna accessToken + refreshToken</th></tr>
-</table>
-<table>
-<tr><th>POST</th><th>`/auth/refresh`</th><th>Publico</th><th>Renovacao de token</th></tr>
-</table>
-<h3>Usuario</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>GET</th><th>`/users/me`</th><th>JWT</th><th>Perfil do usuario logado</th></tr>
-</table>
-<table>
-<tr><th>PATCH</th><th>`/users/me`</th><th>JWT</th><th>Atualizar perfil</th></tr>
-</table>
-<h3>Simulador de Risco</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>GET</th><th>`/risk/:cep`</th><th>Publico</th><th>Consultar risco por CEP (ViaCEP + fallback)</th></tr>
-</table>
-<h3>Cotacao</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>POST</th><th>`/quotes`</th><th>Publico</th><th>Gerar cotacoes (cep, propertyType, propertyValue)</th></tr>
-</table>
-<table>
-<tr><th>GET</th><th>`/quotes/:id`</th><th>JWT</th><th>Detalhes de uma cotacao</th></tr>
-</table>
-<h3>Pagamento</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>POST</th><th>`/payments`</th><th>JWT</th><th>Criar pagamento (Pix ou cartao)</th></tr>
-</table>
-<table>
-<tr><th>POST</th><th>`/payments/:id/confirm`</th><th>JWT</th><th>Confirmar pagamento</th></tr>
-</table>
-<table>
-<tr><th>GET</th><th>`/payments`</th><th>JWT</th><th>Listar pagamentos do usuario</th></tr>
-</table>
-<h3>Apolice</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>GET</th><th>`/policies`</th><th>JWT</th><th>Listar apolices do usuario</th></tr>
-</table>
-<table>
-<tr><th>GET</th><th>`/policies/:id`</th><th>JWT</th><th>Detalhes da apolice</th></tr>
-</table>
-<table>
-<tr><th>POST</th><th>`/policies/:id/cancel`</th><th>JWT</th><th>Cancelar apolice</th></tr>
-</table>
-<h3>Corretor</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>POST</th><th>`/brokers/onboard`</th><th>JWT (Broker)</th><th>Onboarding com registro SUSEP</th></tr>
-</table>
-<table>
-<tr><th>GET</th><th>`/brokers/dashboard`</th><th>JWT (Broker)</th><th>Metricas do dashboard</th></tr>
-</table>
-<table>
-<tr><th>GET</th><th>`/brokers/leads`</th><th>JWT (Broker)</th><th>Listar leads</th></tr>
-</table>
-<table>
-<tr><th>PATCH</th><th>`/brokers/leads/:id`</th><th>JWT (Broker)</th><th>Atualizar status do lead</th></tr>
-</table>
-<table>
-<tr><th>POST</th><th>`/brokers/referral`</th><th>JWT (Broker)</th><th>Gerar link de referencia</th></tr>
-</table>
-<table>
-<tr><th>GET</th><th>`/brokers/referrals`</th><th>JWT (Broker)</th><th>Listar referrals</th></tr>
-</table>
-<table>
-<tr><th>GET</th><th>`/brokers/commissions`</th><th>JWT (Broker)</th><th>Listar comissoes</th></tr>
-</table>
-<h3>Admin</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>GET</th><th>`/admin/metrics`</th><th>JWT (Admin)</th><th>Metricas da plataforma</th></tr>
-</table>
-<table>
-<tr><th>GET</th><th>`/admin/brokers`</th><th>JWT (Admin)</th><th>Listar corretores</th></tr>
-</table>
-<table>
-<tr><th>PATCH</th><th>`/admin/brokers/:id/verify`</th><th>JWT (Admin)</th><th>Verificar/aprovar corretor</th></tr>
-</table>
-<h3>Health</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>GET</th><th>`/health`</th><th>Publico</th><th>Status da API</th></tr>
-</table>
-<p>---</p>
-<h2>Setup Local</h2>
-<h3>Pre-requisitos</h3>
-<ul>
-<li><strong>Node.js</strong> >= 20.x</li>
-</ul>
-<ul>
-<li><strong>npm</strong> >= 10.x</li>
-</ul>
-<ul>
-<li><strong>Docker</strong> >= 24.x e <strong>Docker Compose</strong> >= 2.x</li>
-</ul>
-<h3>Passo a passo</h3>
-<pre>
+</pre> <table> <tr><th>Modelo</th><th>Descricao</th><th>Campos-chave</th></tr> </table> <table> </table> <table> <tr><th>**User**</th><th>Usuario (consumidor/corretor/admin)</th><th>email, role, passwordHash</th></tr> </table> <table> <tr><th>**BrokerProfile**</th><th>Perfil profissional do corretor</th><th>susepRegistration, status (PENDING/ACTIVE)</th></tr> </table> <table> <tr><th>**RiskData**</th><th>Risco de calamidade por CEP</th><th>cep, riskLevel, riskTypes, avgDamage</th></tr> </table> <table> <tr><th>**Quote**</th><th>Cotacao de seguro</th><th>providerName, monthlyPremium, coverageDetails (JSON)</th></tr> </table> <table> <tr><th>**Payment**</th><th>Pagamento (unico ou recorrente)</th><th>method (PIX/CARD), status, gatewayId</th></tr> </table> <table> <tr><th>**Policy**</th><th>Apolice emitida</th><th>policyNumber (SEG360-YYYYMMDD-XXXXX), status</th></tr> </table> <table> <tr><th>**Lead**</th><th>Lead atribuido a corretor</th><th>consumerName, cep, status (NEW/CONTACTED/CONVERTED/LOST)</th></tr> </table> <table> <tr><th>**Referral**</th><th>Link de referencia do corretor</th><th>code, clicks, quotesGenerated, salesCompleted</th></tr> </table> <table> <tr><th>**Commission**</th><th>Comissao por venda</th><th>amount, percentage, status (PENDING/PAID)</th></tr> </table> <table> <tr><th>**EmailLog**</th><th>Auditoria de emails enviados</th><th>templateId, status (SENT/FAILED)</th></tr> </table> <table> <tr><th>**InsurancePartner**</th><th>Seguradora parceira (schema)</th><th>apiEndpoint, commissionRate</th></tr> </table> <p>---</p> <h2>API — Endpoints</h2> <p>Base URL: <code>http://localhost:3001/api</code></p> <h3>Autenticacao</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>POST</th><th>`/auth/register`</th><th>Publico</th><th>Registro (email, password, name, role)</th></tr> </table> <table> <tr><th>POST</th><th>`/auth/login`</th><th>Publico</th><th>Login — retorna accessToken + refreshToken</th></tr> </table> <table> <tr><th>POST</th><th>`/auth/refresh`</th><th>Publico</th><th>Renovacao de token</th></tr> </table> <h3>Usuario</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>GET</th><th>`/users/me`</th><th>JWT</th><th>Perfil do usuario logado</th></tr> </table> <table> <tr><th>PATCH</th><th>`/users/me`</th><th>JWT</th><th>Atualizar perfil</th></tr> </table> <h3>Simulador de Risco</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>GET</th><th>`/risk/:cep`</th><th>Publico</th><th>Consultar risco por CEP (ViaCEP + fallback)</th></tr> </table> <h3>Cotacao</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>POST</th><th>`/quotes`</th><th>Publico</th><th>Gerar cotacoes (cep, propertyType, propertyValue)</th></tr> </table> <table> <tr><th>GET</th><th>`/quotes/:id`</th><th>JWT</th><th>Detalhes de uma cotacao</th></tr> </table> <h3>Pagamento</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>POST</th><th>`/payments`</th><th>JWT</th><th>Criar pagamento (Pix ou cartao)</th></tr> </table> <table> <tr><th>POST</th><th>`/payments/:id/confirm`</th><th>JWT</th><th>Confirmar pagamento</th></tr> </table> <table> <tr><th>GET</th><th>`/payments`</th><th>JWT</th><th>Listar pagamentos do usuario</th></tr> </table> <h3>Apolice</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>GET</th><th>`/policies`</th><th>JWT</th><th>Listar apolices do usuario</th></tr> </table> <table> <tr><th>GET</th><th>`/policies/:id`</th><th>JWT</th><th>Detalhes da apolice</th></tr> </table> <table> <tr><th>POST</th><th>`/policies/:id/cancel`</th><th>JWT</th><th>Cancelar apolice</th></tr> </table> <h3>Corretor</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>POST</th><th>`/brokers/onboard`</th><th>JWT (Broker)</th><th>Onboarding com registro SUSEP</th></tr> </table> <table> <tr><th>GET</th><th>`/brokers/dashboard`</th><th>JWT (Broker)</th><th>Metricas do dashboard</th></tr> </table> <table> <tr><th>GET</th><th>`/brokers/leads`</th><th>JWT (Broker)</th><th>Listar leads</th></tr> </table> <table> <tr><th>PATCH</th><th>`/brokers/leads/:id`</th><th>JWT (Broker)</th><th>Atualizar status do lead</th></tr> </table> <table> <tr><th>POST</th><th>`/brokers/referral`</th><th>JWT (Broker)</th><th>Gerar link de referencia</th></tr> </table> <table> <tr><th>GET</th><th>`/brokers/referrals`</th><th>JWT (Broker)</th><th>Listar referrals</th></tr> </table> <table> <tr><th>GET</th><th>`/brokers/commissions`</th><th>JWT (Broker)</th><th>Listar comissoes</th></tr> </table> <h3>Admin</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>GET</th><th>`/admin/metrics`</th><th>JWT (Admin)</th><th>Metricas da plataforma</th></tr> </table> <table> <tr><th>GET</th><th>`/admin/brokers`</th><th>JWT (Admin)</th><th>Listar corretores</th></tr> </table> <table> <tr><th>PATCH</th><th>`/admin/brokers/:id/verify`</th><th>JWT (Admin)</th><th>Verificar/aprovar corretor</th></tr> </table> <h3>Health</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Auth</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>GET</th><th>`/health`</th><th>Publico</th><th>Status da API</th></tr> </table> <p>---</p> <h2>Setup Local</h2> <h3>Pre-requisitos</h3> <ul> <li><strong>Node.js</strong> >= 20.x</li> </ul> <ul> <li><strong>npm</strong> >= 10.x</li> </ul> <ul> <li><strong>Docker</strong> >= 24.x e <strong>Docker Compose</strong> >= 2.x</li> </ul> <h3>Passo a passo</h3> <pre>
 
 # 1. Clone o repositorio
 
@@ -862,9 +313,7 @@ DATABASE_URL=postgresql://seg360:seg360@localhost:5432/seg360 npx ts-node prisma
 
 cd ../..
 
-</pre>
-<h3>Iniciar o desenvolvimento</h3>
-<pre>
+</pre> <h3>Iniciar o desenvolvimento</h3> <pre>
 
 # Terminal 1 — Backend (porta 3001)
 
@@ -876,142 +325,7 @@ cd apps/api &amp;&amp; npm run dev
 
 cd apps/web &amp;&amp; npm run dev
 
-</pre>
-<h3>Acessar</h3>
-<table>
-<tr><th>Servico</th><th>URL</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>Frontend</th><th>http://localhost:3000</th></tr>
-</table>
-<table>
-<tr><th>API</th><th>http://localhost:3001/api</th></tr>
-</table>
-<table>
-<tr><th>Health Check</th><th>http://localhost:3001/api/health</th></tr>
-</table>
-<table>
-<tr><th>Prisma Studio</th><th>`cd apps/api &amp;&amp; npx prisma studio`</th></tr>
-</table>
-<h3>Usuario admin padrao (seed)</h3>
-<table>
-<tr><th>Campo</th><th>Valor</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>Email</th><th>`admin@seg360.com.br`</th></tr>
-</table>
-<table>
-<tr><th>Senha</th><th>`Admin123!`</th></tr>
-</table>
-<table>
-<tr><th>Role</th><th>ADMIN</th></tr>
-</table>
-<p>---</p>
-<h2>Scripts Disponiveis</h2>
-<h3>Root (monorepo)</h3>
-<table>
-<tr><th>Script</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>`npm install`</th><th>Instala dependencias de todos os workspaces</th></tr>
-</table>
-<h3>Backend (`apps/api/`)</h3>
-<table>
-<tr><th>Script</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>`npm run dev`</th><th>Inicia API com hot-reload (watch mode)</th></tr>
-</table>
-<table>
-<tr><th>`npm run build`</th><th>Build de producao</th></tr>
-</table>
-<table>
-<tr><th>`npm run start:prod`</th><th>Inicia build de producao</th></tr>
-</table>
-<table>
-<tr><th>`npm test`</th><th>Roda todos os testes unitarios</th></tr>
-</table>
-<table>
-<tr><th>`npm run test:watch`</th><th>Testes em watch mode</th></tr>
-</table>
-<table>
-<tr><th>`npm run test:cov`</th><th>Testes com cobertura</th></tr>
-</table>
-<table>
-<tr><th>`npm run prisma:migrate`</th><th>Criar/rodar migrations</th></tr>
-</table>
-<table>
-<tr><th>`npm run prisma:generate`</th><th>Gerar Prisma Client</th></tr>
-</table>
-<table>
-<tr><th>`npm run prisma:studio`</th><th>Abrir Prisma Studio (GUI do banco)</th></tr>
-</table>
-<table>
-<tr><th>`npm run prisma:seed`</th><th>Popular banco com dados iniciais</th></tr>
-</table>
-<h3>Frontend (`apps/web/`)</h3>
-<table>
-<tr><th>Script</th><th>Descricao</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>`npm run dev`</th><th>Inicia Next.js com hot-reload (porta 3000)</th></tr>
-</table>
-<table>
-<tr><th>`npm run build`</th><th>Build de producao</th></tr>
-</table>
-<table>
-<tr><th>`npm run start`</th><th>Inicia build de producao</th></tr>
-</table>
-<table>
-<tr><th>`npm run lint`</th><th>Lint com ESLint</th></tr>
-</table>
-<p>---</p>
-<h2>Testes</h2>
-<p>O projeto possui <strong>39 testes unitarios</strong> distribuidos em <strong>9 suites</strong>:</p>
-<table>
-<tr><th>Suite</th><th>Testes</th><th>Cobertura</th></tr>
-</table>
-<table>
-</table>
-<table>
-<tr><th>HealthController</th><th>1</th><th>Health check endpoint</th></tr>
-</table>
-<table>
-<tr><th>AuthService</th><th>5</th><th>Register, login, refresh, duplicata, senha invalida</th></tr>
-</table>
-<table>
-<tr><th>RolesGuard</th><th>6</th><th>Permissoes CONSUMER, BROKER, ADMIN, @Public()</th></tr>
-</table>
-<table>
-<tr><th>RiskService</th><th>4</th><th>CEP valido, fallback cidade, CEP invalido, ViaCEP</th></tr>
-</table>
-<table>
-<tr><th>QuotationService</th><th>2</th><th>Geracao de cotacoes, mock adapter</th></tr>
-</table>
-<table>
-<tr><th>PaymentService</th><th>4</th><th>Pix, cartao, cotacao expirada, confirmacao</th></tr>
-</table>
-<table>
-<tr><th>PolicyService</th><th>4</th><th>Emissao, cancelamento, ownership, status</th></tr>
-</table>
-<table>
-<tr><th>BrokerService</th><th>5</th><th>Onboarding, SUSEP, duplicata, referral, dashboard</th></tr>
-</table>
-<table>
-<tr><th>EmailService</th><th>4</th><th>Templates, retry, logging, falha</th></tr>
-</table>
-<h3>Rodar os testes</h3>
-<pre>
+</pre> <h3>Acessar</h3> <table> <tr><th>Servico</th><th>URL</th></tr> </table> <table> </table> <table> <tr><th>Frontend</th><th>http://localhost:3000</th></tr> </table> <table> <tr><th>API</th><th>http://localhost:3001/api</th></tr> </table> <table> <tr><th>Health Check</th><th>http://localhost:3001/api/health</th></tr> </table> <table> <tr><th>Prisma Studio</th><th>`cd apps/api &amp;&amp; npx prisma studio`</th></tr> </table> <h3>Usuario admin padrao (seed)</h3> <table> <tr><th>Campo</th><th>Valor</th></tr> </table> <table> </table> <table> <tr><th>Email</th><th>`admin@seg360.com.br`</th></tr> </table> <table> <tr><th>Senha</th><th>`Admin123!`</th></tr> </table> <table> <tr><th>Role</th><th>ADMIN</th></tr> </table> <p>---</p> <h2>Scripts Disponiveis</h2> <h3>Root (monorepo)</h3> <table> <tr><th>Script</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>`npm install`</th><th>Instala dependencias de todos os workspaces</th></tr> </table> <h3>Backend (`apps/api/`)</h3> <table> <tr><th>Script</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>`npm run dev`</th><th>Inicia API com hot-reload (watch mode)</th></tr> </table> <table> <tr><th>`npm run build`</th><th>Build de producao</th></tr> </table> <table> <tr><th>`npm run start:prod`</th><th>Inicia build de producao</th></tr> </table> <table> <tr><th>`npm test`</th><th>Roda todos os testes unitarios</th></tr> </table> <table> <tr><th>`npm run test:watch`</th><th>Testes em watch mode</th></tr> </table> <table> <tr><th>`npm run test:cov`</th><th>Testes com cobertura</th></tr> </table> <table> <tr><th>`npm run prisma:migrate`</th><th>Criar/rodar migrations</th></tr> </table> <table> <tr><th>`npm run prisma:generate`</th><th>Gerar Prisma Client</th></tr> </table> <table> <tr><th>`npm run prisma:studio`</th><th>Abrir Prisma Studio (GUI do banco)</th></tr> </table> <table> <tr><th>`npm run prisma:seed`</th><th>Popular banco com dados iniciais</th></tr> </table> <h3>Frontend (`apps/web/`)</h3> <table> <tr><th>Script</th><th>Descricao</th></tr> </table> <table> </table> <table> <tr><th>`npm run dev`</th><th>Inicia Next.js com hot-reload (porta 3000)</th></tr> </table> <table> <tr><th>`npm run build`</th><th>Build de producao</th></tr> </table> <table> <tr><th>`npm run start`</th><th>Inicia build de producao</th></tr> </table> <table> <tr><th>`npm run lint`</th><th>Lint com ESLint</th></tr> </table> <p>---</p> <h2>Testes</h2> <p>O projeto possui <strong>39 testes unitarios</strong> distribuidos em <strong>9 suites</strong>:</p> <table> <tr><th>Suite</th><th>Testes</th><th>Cobertura</th></tr> </table> <table> </table> <table> <tr><th>HealthController</th><th>1</th><th>Health check endpoint</th></tr> </table> <table> <tr><th>AuthService</th><th>5</th><th>Register, login, refresh, duplicata, senha invalida</th></tr> </table> <table> <tr><th>RolesGuard</th><th>6</th><th>Permissoes CONSUMER, BROKER, ADMIN, @Public()</th></tr> </table> <table> <tr><th>RiskService</th><th>4</th><th>CEP valido, fallback cidade, CEP invalido, ViaCEP</th></tr> </table> <table> <tr><th>QuotationService</th><th>2</th><th>Geracao de cotacoes, mock adapter</th></tr> </table> <table> <tr><th>PaymentService</th><th>4</th><th>Pix, cartao, cotacao expirada, confirmacao</th></tr> </table> <table> <tr><th>PolicyService</th><th>4</th><th>Emissao, cancelamento, ownership, status</th></tr> </table> <table> <tr><th>BrokerService</th><th>5</th><th>Onboarding, SUSEP, duplicata, referral, dashboard</th></tr> </table> <table> <tr><th>EmailService</th><th>4</th><th>Templates, retry, logging, falha</th></tr> </table> <h3>Rodar os testes</h3> <pre>
 
 # Todos os testes do backend
 
@@ -1035,11 +349,7 @@ cd apps/api &amp;&amp; npm run test:cov
 
 cd apps/api &amp;&amp; npx jest --testPathPattern=auth
 
-</pre>
-<p>---</p>
-<h2>Deploy</h2>
-<h3>Arquitetura recomendada de producao</h3>
-<pre>
+</pre> <p>---</p> <h2>Deploy</h2> <h3>Arquitetura recomendada de producao</h3> <pre>
 
 Vercel (free tier)     → apps/web (Next.js — SSR/SSG)
 
@@ -1049,9 +359,7 @@ Neon (free tier)       → PostgreSQL 16
 
 Upstash (free tier)    → Redis 7
 
-</pre>
-<h3>Alternativa AWS (producao em escala)</h3>
-<pre>
+</pre> <h3>Alternativa AWS (producao em escala)</h3> <pre>
 
 Vercel                 → Frontend (CDN + Edge)
 
@@ -1065,26 +373,7 @@ AWS SES                → Emails transacionais
 
 AWS S3                 → PDFs de apolice
 
-</pre>
-<h3>Variaveis de ambiente para deploy</h3>
-<p>O frontend precisa apenas de:</p>
-<ul>
-<li><code>NEXT_PUBLIC_API_URL</code> — URL da API em producao</li>
-</ul>
-<p>O backend precisa de:</p>
-<ul>
-<li><code>DATABASE_URL</code> — Connection string do PostgreSQL</li>
-</ul>
-<ul>
-<li><code>REDIS_URL</code> — Connection string do Redis</li>
-</ul>
-<ul>
-<li><code>JWT_SECRET</code> / <code>JWT_REFRESH_SECRET</code> — Segredos para tokens (min 32 chars)</li>
-</ul>
-<p>---</p>
-<h2>Variaveis de Ambiente</h2>
-<p>Copie <code>.env.example</code> para <code>.env</code> e ajuste conforme necessario:</p>
-<pre>
+</pre> <h3>Variaveis de ambiente para deploy</h3> <p>O frontend precisa apenas de:</p> <ul> <li><code>NEXT_PUBLIC_API_URL</code> — URL da API em producao</li> </ul> <p>O backend precisa de:</p> <ul> <li><code>DATABASE_URL</code> — Connection string do PostgreSQL</li> </ul> <ul> <li><code>REDIS_URL</code> — Connection string do Redis</li> </ul> <ul> <li><code>JWT_SECRET</code> / <code>JWT_REFRESH_SECRET</code> — Segredos para tokens (min 32 chars)</li> </ul> <p>---</p> <h2>Variaveis de Ambiente</h2> <p>Copie <code>.env.example</code> para <code>.env</code> e ajuste conforme necessario:</p> <pre>
 
 # Database
 
@@ -1136,144 +425,45 @@ VIACEP_BASE_URL=https://viacep.com.br/ws
 
 # ASAAS_WEBHOOK_SECRET=your-webhook-secret
 
-</pre>
-<p>---</p>
-<h2>Roadmap</h2>
-<h3>MVP Atual (Completo)</h3>
-<ul>
-<li>[x] Autenticacao JWT com refresh tokens</li>
-</ul>
-<ul>
-<li>[x] Perfis com RBAC (Consumer, Broker, Admin)</li>
-</ul>
-<ul>
-<li>[x] Landing page com SEO</li>
-</ul>
-<ul>
-<li>[x] Simulador de risco por CEP</li>
-</ul>
-<ul>
-<li>[x] Paginas SEO regionais (SSG)</li>
-</ul>
-<ul>
-<li>[x] Motor de cotacao (mock adapter)</li>
-</ul>
-<ul>
-<li>[x] Comparador de coberturas</li>
-</ul>
-<ul>
-<li>[x] Wizard de cotacao (3 passos)</li>
-</ul>
-<ul>
-<li>[x] Checkout com Pix e cartao (mock)</li>
-</ul>
-<ul>
-<li>[x] Emissao de apolice (SEG360-YYYYMMDD-XXXXX)</li>
-</ul>
-<ul>
-<li>[x] Gestao de assinatura e cancelamento</li>
-</ul>
-<ul>
-<li>[x] Onboarding de corretor (SUSEP)</li>
-</ul>
-<ul>
-<li>[x] Dashboard do corretor com leads e comissoes</li>
-</ul>
-<ul>
-<li>[x] Links de referencia com rastreamento</li>
-</ul>
-<ul>
-<li>[x] Dashboard do consumidor</li>
-</ul>
-<ul>
-<li>[x] Painel administrativo</li>
-</ul>
-<ul>
-<li>[x] Sistema de email (6 templates)</li>
-</ul>
-<ul>
-<li>[x] 39 testes unitarios</li>
-</ul>
-<h3>Proximos Passos</h3>
-<ul>
-<li>[ ] <strong>Integracao real de pagamento</strong> — Substituir mock por Asaas/Stripe/Mercado Pago</li>
-</ul>
-<ul>
-<li>[ ] <strong>Integracao real de insurtechs</strong> — Substituir MockAdapter por APIs reais (Simple2u, 88i)</li>
-</ul>
-<ul>
-<li>[ ] <strong>Envio real de emails</strong> — Integrar AWS SES ou SendGrid</li>
-</ul>
-<ul>
-<li>[ ] <strong>Testes E2E</strong> — Cypress ou Playwright para fluxos criticos</li>
-</ul>
-<ul>
-<li>[ ] <strong>Deploy</strong> — Vercel (frontend) + Railway (backend) + Neon (PostgreSQL)</li>
-</ul>
-<ul>
-<li>[ ] <strong>Cache Redis</strong> — Implementar cache de cotacoes e dados de risco</li>
-</ul>
-<ul>
-<li>[ ] <strong>ESLint + Prettier</strong> — Configurar regras compartilhadas no monorepo</li>
-</ul>
-<ul>
-<li>[ ] <strong>Monitoramento</strong> — Sentry para error tracking</li>
-</ul>
-<h3>Visao de Longo Prazo (Fase 2+)</h3>
-<ul>
-<li>Motor de alertas climaticos integrado (Cemaden/INMET)</li>
-</ul>
-<ul>
-<li>App mobile nativo (iOS + Android)</li>
-</ul>
-<ul>
-<li>Acionamento de sinistro digital</li>
-</ul>
-<ul>
-<li>White-label para assessorias de seguros</li>
-</ul>
-<ul>
-<li>Gamificacao para corretores</li>
-</ul>
-<ul>
-<li>Sandbox SUSEP para produtos proprios</li>
-</ul>
-<ul>
-<li>Embedded Insurance (bancos, imobiliarias, construtoras)</li>
-</ul>
-<ul>
-<li>Expansao para America Latina</li>
-</ul>
-<p>---</p>
-<h2>Contribuicao</h2>
-<p>Este e um projeto proprietario. Para contribuir:</p>
-<p>1. Faca um fork do repositorio</p>
-<p>2. Crie uma branch para sua feature (<code>git checkout -b feature/minha-feature</code>)</p>
-<p>3. Commit suas mudancas (<code>git commit -m 'feat: adiciona minha feature'</code>)</p>
-<p>4. Push para a branch (<code>git push origin feature/minha-feature</code>)</p>
-<p>5. Abra um Pull Request</p>
-<h3>Convencoes</h3>
-<ul>
-<li><strong>Codigo</strong>: Ingles</li>
-</ul>
-<ul>
-<li><strong>Documentos de negocio</strong>: Portugues (pt-BR)</li>
-</ul>
-<ul>
-<li><strong>URLs de paginas</strong>: Portugues (<code>/painel</code>, <code>/corretor</code>, <code>/cotacao</code>)</li>
-</ul>
-<ul>
-<li><strong>Commits</strong>: Conventional Commits (<code>feat:</code>, <code>fix:</code>, <code>docs:</code>, <code>refactor:</code>)</li>
-</ul>
-<ul>
-<li><strong>Testes</strong>: Arquivos <code>.spec.ts</code> (backend) e <code>.test.tsx</code> (frontend)</li>
-</ul>
-<p>---</p>
-<p><strong>Seg360</strong> — Protecao contra calamidades ao alcance de todos.</p>
-<p><br/></p>
-<p>Feito com TypeScript, cafe e a convicao de que todo brasileiro merece estar protegido.</p>
-<p></p></p>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-seg360">arckhe-seg360</a></div>
-</body>
-</html>
+</pre> <p>---</p> <h2>Roadmap</h2> <h3>MVP Atual (Completo)</h3> <ul> <li>[x] Autenticacao JWT com refresh tokens</li> </ul> <ul> <li>[x] Perfis com RBAC (Consumer, Broker, Admin)</li> </ul> <ul> <li>[x] Landing page com SEO</li> </ul> <ul> <li>[x] Simulador de risco por CEP</li> </ul> <ul> <li>[x] Paginas SEO regionais (SSG)</li> </ul> <ul> <li>[x] Motor de cotacao (mock adapter)</li> </ul> <ul> <li>[x] Comparador de coberturas</li> </ul> <ul> <li>[x] Wizard de cotacao (3 passos)</li> </ul> <ul> <li>[x] Checkout com Pix e cartao (mock)</li> </ul> <ul> <li>[x] Emissao de apolice (SEG360-YYYYMMDD-XXXXX)</li> </ul> <ul> <li>[x] Gestao de assinatura e cancelamento</li> </ul> <ul> <li>[x] Onboarding de corretor (SUSEP)</li> </ul> <ul> <li>[x] Dashboard do corretor com leads e comissoes</li> </ul> <ul> <li>[x] Links de referencia com rastreamento</li> </ul> <ul> <li>[x] Dashboard do consumidor</li> </ul> <ul> <li>[x] Painel administrativo</li> </ul> <ul> <li>[x] Sistema de email (6 templates)</li> </ul> <ul> <li>[x] 39 testes unitarios</li> </ul> <h3>Proximos Passos</h3> <ul> <li>[ ] <strong>Integracao real de pagamento</strong> — Substituir mock por Asaas/Stripe/Mercado Pago</li> </ul> <ul> <li>[ ] <strong>Integracao real de insurtechs</strong> — Substituir MockAdapter por APIs reais (Simple2u, 88i)</li> </ul> <ul> <li>[ ] <strong>Envio real de emails</strong> — Integrar AWS SES ou SendGrid</li> </ul> <ul> <li>[ ] <strong>Testes E2E</strong> — Cypress ou Playwright para fluxos criticos</li> </ul> <ul> <li>[ ] <strong>Deploy</strong> — Vercel (frontend) + Railway (backend) + Neon (PostgreSQL)</li> </ul> <ul> <li>[ ] <strong>Cache Redis</strong> — Implementar cache de cotacoes e dados de risco</li> </ul> <ul> <li>[ ] <strong>ESLint + Prettier</strong> — Configurar regras compartilhadas no monorepo</li> </ul> <ul> <li>[ ] <strong>Monitoramento</strong> — Sentry para error tracking</li> </ul> <h3>Visao de Longo Prazo (Fase 2+)</h3> <ul> <li>Motor de alertas climaticos integrado (Cemaden/INMET)</li> </ul> <ul> <li>App mobile nativo (iOS + Android)</li> </ul> <ul> <li>Acionamento de sinistro digital</li> </ul> <ul> <li>White-label para assessorias de seguros</li> </ul> <ul> <li>Gamificacao para corretores</li> </ul> <ul> <li>Sandbox SUSEP para produtos proprios</li> </ul> <ul> <li>Embedded Insurance (bancos, imobiliarias, construtoras)</li> </ul> <ul> <li>Expansao para America Latina</li> </ul> <p>---</p> <h2>Contribuicao</h2> <p>Este e um projeto proprietario. Para contribuir:</p> <p>1. Faca um fork do repositorio</p> <p>2. Crie uma branch para sua feature (<code>git checkout -b feature/minha-feature</code>)</p> <p>3. Commit suas mudancas (<code>git commit -m 'feat: adiciona minha feature'</code>)</p> <p>4. Push para a branch (<code>git push origin feature/minha-feature</code>)</p> <p>5. Abra um Pull Request</p> <h3>Convencoes</h3> <ul> <li><strong>Codigo</strong>: Ingles</li> </ul> <ul> <li><strong>Documentos de negocio</strong>: Portugues (pt-BR)</li> </ul> <ul> <li><strong>URLs de paginas</strong>: Portugues (<code>/painel</code>, <code>/corretor</code>, <code>/cotacao</code>)</li> </ul> <ul> <li><strong>Commits</strong>: Conventional Commits (<code>feat:</code>, <code>fix:</code>, <code>docs:</code>, <code>refactor:</code>)</li> </ul> <ul> <li><strong>Testes</strong>: Arquivos <code>.spec.ts</code> (backend) e <code>.test.tsx</code> (frontend)</li> </ul> <p>---</p> <p><strong>Seg360</strong> — Protecao contra calamidades ao alcance de todos.</p> <p><br></p> <p>Feito com TypeScript, cafe e a convicao de que todo brasileiro merece estar protegido.</p> <p></p><p></p> </div> <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-seg360">arckhe-seg360</a></div> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
