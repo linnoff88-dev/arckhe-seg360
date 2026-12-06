@@ -1,4 +1,4 @@
-[![arckhe-seg360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seg360/)
+[![arckhe-seg360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seg360/guia/)
 
 <p align="center">
 
